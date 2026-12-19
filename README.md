@@ -157,7 +157,6 @@ During the pulley design, we calculated the required tendon displacement and use
 - [Servo Holder (.STL)](cad/servo_holder.stl)
 - [Soft Tentacle (.STL)](cad/soft_tentacle.stl)
 - [CAD Folder](cad/)
-- [CAD README](cad/README.md)
 
 ## 8. Firmware Development – FirmGen
 
@@ -216,27 +215,31 @@ Test the individual servo movements and observe how tendon pulling produces the 
 ## 10. Repository Structure
 
 ```text
-Hardware_Hackathon4.0_AdaptiveLogarithmicTentacle/
+Hardware_Hackathon4.0_Adaptive-Logarithmic-Tentacle-End-Effector/
 │
 ├── cad/
-│   ├── Tentacle/
-│   ├── Pulley/
-│   └── Base/
+│   ├── README.md
+│   ├── cad_complete.step.step
+│   ├── laser_cut.dxf
+│   ├── pulley_system.stl
+│   ├── servo_holder.stl
+│   └── soft_tentacle.stl
 │
 ├── code/
-│   ├── Firmware/
-│   └── FirmGen-Export/
 │
 ├── docs/
 │   ├── Day-01.md
 │   ├── Day-02.md
 │   ├── Day-03.md
-│   ├── Day-04.md
-│   ├── PCB/
-│   └── images/
+│   └── Day-04.md
+│
+├── pcb/
+│   ├── README.md
+│   ├── pcb_design.zip
+│   └── silicore.kicad_pcb
 │
 └── README.md
-```
+
 
 ## 11. Four-Day Development Journey
 
