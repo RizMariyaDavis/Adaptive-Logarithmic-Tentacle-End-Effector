@@ -150,13 +150,15 @@ During the pulley design, we calculated the required tendon displacement and use
 
 
 ### CAD Files
+Complete CAD Assembly (.STEP)
 
-| Design           | File                   |
-| ---------------- | ---------------------- |
-| Tentacle model   | [View CAD files](cad/) |
-| Pulley mechanism | [View CAD files](cad/) |
-| Base design      | [View CAD files](cad/) |
+Laser-Cut Design (.DXF)
 
+Pulley System (.STL)
+
+Servo Holder (.STL)
+
+Soft Tentacle (.STL)
 *STEP files are included in the CAD directory.*
 
 ## 8. Firmware Development – FirmGen
@@ -249,12 +251,6 @@ Our project evolved through four days of designing, experimenting and building.
 | Day 3 | FirmGen firmware development, laser-cut base design, tendon material selection and PCB assembly. |
 | Day 4 | Mechanical fabrication, final assembly and firmware integration.                                 |
 
-For a detailed account of our development process:
-
-- [Day 1 – Problem Identification](docs/Day-01.md)
-- [Day 2 – Mechanical and PCB Design](docs/Day-02.md)
-- [Day 3 – Firmware and PCB Assembly](docs/Day-03.md)
-- [Day 4 – Final Assembly](docs/Day-04.md)
 
 ## 12. Project Gallery
 
