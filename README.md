@@ -130,6 +130,9 @@ The PCB design was completed, Gerber files were generated, and the board was man
 
 **Gerber Files:** [Add Gerber folder link here]
 
+<img width="1067" height="567" alt="Screenshot 2026-12-19 114440" src="https://github.com/user-attachments/assets/bf4129ce-ea4c-4ac0-b3ea-3fde44ce9998" />
+<img width="463" height="582" alt="Screenshot 2026-12-19 115530" src="https://github.com/user-attachments/assets/b31a5c2d-756e-4f21-bd54-49cc90ef2ed9" />
+
 
 ## 7. Mechanical Design and CAD
 
@@ -143,6 +146,10 @@ The major CAD components include:
 4. **Laser-Cut Base:** A supporting structure for mounting the pulley system.
 
 During the pulley design, we calculated the required tendon displacement and used an estimated travel of approximately 7 cm as a reference for determining the pulley dimensions.
+
+<img width="1600" height="955" alt="image" src="https://github.com/user-attachments/assets/f83a37bf-2498-4039-b8a6-c5b6fdd78900" />
+<img width="1600" height="955" alt="image" src="https://github.com/user-attachments/assets/dc694b47-0a47-48c0-ac4d-146a48aa0ff8" />
+
 
 ### CAD Files
 
