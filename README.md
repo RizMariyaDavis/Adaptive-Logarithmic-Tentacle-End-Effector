@@ -76,6 +76,10 @@ The prototype consists of three main sections:
 - Firmware developed using FirmGen-CraftifAI
 - Independent servo motor control.
 - Tendon movement and bending control.
+  <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/aa4dc91c-2714-4284-9d84-0045b29b43f7" />
+
+  <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/3ee30b22-ffb5-4f73-99bf-4208aa05e974" />
+
 
 ## 5. Hardware Components – Bill of Materials
 
@@ -125,6 +129,7 @@ The PCB design was completed, Gerber files were generated, and the board was man
 **PCB Design Files:** [Add PCB project link here]
 
 **Gerber Files:** [Add Gerber folder link here]
+
 
 ## 7. Mechanical Design and CAD
 
@@ -266,16 +271,21 @@ A short demonstration of our robotic tentacle, showing its mechanical structure,
 
 ## 14. Current Limitations and Future Improvements
 
-The current prototype represents our initial implementation of a tendon-driven adaptive robotic end effector.
+The current prototype represents our initial implementation of a tendon-driven adaptive robotic end effector. While the design provides a foundation for flexible gripping, there are several opportunities to improve its capabilities and explore new applications in future versions.
 
-Some areas that can be improved in future versions include:
+Some of the improvements and possible extensions include:
 
-- **Gripping Force Control:** Integrating force sensors to regulate gripping pressure.
-- **Object Detection:** Using cameras or sensors to identify object shapes and sizes.
-- **Grasp Verification:** Adding sensors to confirm successful object gripping and release.
-- **Multi-Tentacle Expansion:** Using the expandable PCB design to control up to three tentacles.
-- **Improved Motion Control:** Developing more precise tendon coordination and bending algorithms.
-- **Material Optimization:** Exploring improved flexible materials for better durability and reduced friction.
+- **Gripping Force Control:** Integrating force sensors to regulate gripping pressure and prevent damage to delicate objects.
+- **Object Detection:** Using cameras or sensors to identify object shapes, sizes, and positions before gripping.
+- **Grasp Verification:** Adding sensors to confirm whether an object has been successfully gripped, lifted, or released.
+- **Multi-Tentacle Expansion:** Using the expandable PCB design to control up to three tentacles, allowing objects to be held more securely from multiple directions.
+- **Improved Motion Control:** Developing more precise tendon coordination and bending algorithms for smoother and more controlled movements.
+- **Material Optimization:** Exploring flexible materials such as **TPU (Thermoplastic Polyurethane)** for 3D printing the tentacle segments, improving flexibility, durability, and adaptability.
+- **Vacuum Suction Integration:** Adding vacuum-based suction cups at the end of the tentacle or as an additional gripping mechanism. This could make it easier to pick up flat objects such as sheets, cards, and other objects that are difficult to grip using mechanical bending alone.
+- **Multiple-Arm Gripping:** Expanding the design to use multiple tentacles working together, making it easier to grasp larger, irregularly shaped, or heavier objects.
+- **Rescue and Drone Applications:** Exploring the use of lightweight, flexible tentacle-based grippers in rescue operations, where they could help retrieve objects from narrow or difficult-to-reach spaces. They could also be integrated with drones for object retrieval and handling in areas that are difficult for humans to access.
+
+These improvements could help develop the prototype into a more versatile gripping system with potential applications in industrial automation, object handling, rescue operations, and aerial robotics. 
 
 ## 15. Acknowledgements
 
