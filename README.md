@@ -1,5 +1,5 @@
 # Adaptive End Effector – Logarithmic Robotic Tentacle
-
+_silicore.kicad_pro.lck
 **Hardware Hackathon 4.0 | Adaptive Robotic End-Effector Mechanisms for Industrial Automation**
 
 ## 1. Project Overview
