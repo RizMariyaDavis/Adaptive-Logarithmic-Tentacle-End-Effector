@@ -38,6 +38,21 @@ The working concept is based on differential tendon movement:
 We selected fishing line as the tendon material to reduce friction and allow smoother movement through the tentacle.
 <img width="830" height="1012" alt="image" src="https://github.com/user-attachments/assets/eeee2c89-1eb0-47cc-9949-ac9b5d8f1dac" />
 
+## Target Users
+
+The adaptive robotic tentacle is designed for applications where conventional rigid grippers may struggle to handle objects with different shapes, sizes, and surface characteristics.
+
+Potential target users include:
+
+- **Manufacturing and Industrial Automation:** Industries looking for flexible gripping solutions to handle objects with varying geometries on production and assembly lines.
+- **Warehouse and Logistics Operations:** Automated material-handling systems that need to pick and move objects of different shapes and sizes.
+- **Robotics and Research Institutions:** Students, researchers, and robotics developers exploring soft robotics, tendon-driven mechanisms, and adaptive gripping technologies.
+- **Agriculture:** Agricultural automation systems that require gentle handling of fruits, vegetables, and other delicate objects.
+- **Rescue and Disaster Management Teams:** Robotic systems designed to retrieve objects from narrow, confined, or difficult-to-reach spaces.
+- **Drone and Aerial Robotics Developers:** Developers exploring lightweight robotic grippers for aerial object retrieval and handling.
+- **Educational Institutions and Makers:** Students and hobbyists interested in experimenting with flexible robotic mechanisms, embedded systems, and 3D-printed robotic designs.
+
+The system can be further developed for applications requiring adaptable, lightweight, and flexible object-gripping mechanisms.
 
 ## 4. System Architecture
 
