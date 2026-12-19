@@ -53,6 +53,9 @@ The prototype consists of three main sections:
 
   <img width="1600" height="955" alt="image" src="https://github.com/user-attachments/assets/6a9729bb-a460-40d0-8827-e90700e4a6cd" />
   <img width="1600" height="955" alt="image" src="https://github.com/user-attachments/assets/4eaacb4c-052f-478c-88b7-ee15240a8cd3" />
+  <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/08e64d7c-6369-40f9-a817-144e01be185c" />
+  <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/a31fe4ee-3458-4d2f-bccd-73afbc324839" />
+
 
 
 ### Electronic System
@@ -63,7 +66,10 @@ The prototype consists of three main sections:
 - Capacitor for servo supply stabilization.
 - External 5V power supply connection.
 
-  
+  <img width="303" height="367" alt="image" src="https://github.com/user-attachments/assets/a79f2f8c-9f4f-48c5-9abf-797b0d13ae9f" />
+  <img width="376" height="506" alt="image" src="https://github.com/user-attachments/assets/29b45333-fea9-4ad5-adde-36569e0497f4" />
+  <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/b272e95a-e098-4744-afd7-274d4c6b90e4" />
+
 
 ### Software System
 
