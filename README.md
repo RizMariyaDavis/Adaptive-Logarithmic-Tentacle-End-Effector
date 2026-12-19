@@ -65,24 +65,29 @@ The prototype consists of three main sections:
 
 ## 5. Hardware Components – Bill of Materials
 
-| Component                           | Quantity | Cost |
-| ----------------------------------- | -------: | ---: |
-| MG90S Metal Gear Micro Servo Motor  |        3 | ₹897 |
-| GLYPH 2040 RP2040 Development Board |        1 | ₹599 |
-| 2×40 Male Pin Header                |        1 |  ₹44 |
-| 220 µF 50 V Capacitor               |        1 |  ₹29 |
-| Desoldering Wick                    |        2 | ₹198 |
-| 2-Pin Screw Terminal (5.01 mm)      |        1 |  ₹29 |
-| USB-A to USB-C Power-Only Cable     |        1 | ₹199 |
+| Component | Quantity | Cost |
+|---|---:|---:|
+| MG90S Metal Gear Micro Servo Motor | 3 | ₹897 |
+| GLYPH 2040 RP2040 Development Board | 1 | ₹599 |
+| 2×40 Male Pin Header | 1 | ₹44 |
+| 220 µF 50 V Capacitor | 1 | ₹29 |
+| Desoldering Wick | 2 | ₹198 |
+| 2-Pin Screw Terminal (5.01 mm) | 1 | ₹29 |
+| USB-A to USB-C Power-Only Cable | 1 | ₹199 |
+| Male Header Pins | 2 | ₹48 |
+| Female Header Pins | 2 | ₹48 |
+| Female 2-Pin JST Cable | 1 | ₹49 |
+| **Total** | | **₹2,140** |
 
-**Total listed component cost: ₹1,995**
+**Total listed component cost: ₹2,140**
 
 ### Additional Mechanical Materials
-
 - 3D-printing filament for the tentacle and pulley.
 - Fishing line for tendon actuation.
 - Flexible backbone material.
 - Laser-cut base material.
+
+*Note: The total includes the listed electronic and supporting components. Mechanical fabrication costs are not included.*
 
 ## 6. PCB Design
 
