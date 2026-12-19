@@ -36,7 +36,7 @@ The working concept is based on differential tendon movement:
 - Coordinated tendon movement allows the tentacle to adapt around an object.
 
 We selected fishing line as the tendon material to reduce friction and allow smoother movement through the tentacle.
-<img width="900" height="1300" alt="image" src="https://github.com/user-attachments/assets/eeee2c89-1eb0-47cc-9949-ac9b5d8f1dac" />
+<img width="830" height="1012" alt="image" src="https://github.com/user-attachments/assets/eeee2c89-1eb0-47cc-9949-ac9b5d8f1dac" />
 
 
 ## 4. System Architecture
