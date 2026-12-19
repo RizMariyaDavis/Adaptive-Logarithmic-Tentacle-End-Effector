@@ -36,6 +36,8 @@ The working concept is based on differential tendon movement:
 - Coordinated tendon movement allows the tentacle to adapt around an object.
 
 We selected fishing line as the tendon material to reduce friction and allow smoother movement through the tentacle.
+<img width="900" height="1300" alt="image" src="https://github.com/user-attachments/assets/eeee2c89-1eb0-47cc-9949-ac9b5d8f1dac" />
+
 
 ## 4. System Architecture
 
@@ -49,6 +51,10 @@ The prototype consists of three main sections:
 - Servo motor mounting arrangement.
 - Laser-cut base for supporting the pulley system.
 
+  <img width="1600" height="955" alt="image" src="https://github.com/user-attachments/assets/6a9729bb-a460-40d0-8827-e90700e4a6cd" />
+  <img width="1600" height="955" alt="image" src="https://github.com/user-attachments/assets/4eaacb4c-052f-478c-88b7-ee15240a8cd3" />
+
+
 ### Electronic System
 
 - GLYPH 2040 RP2040 development board.
@@ -56,6 +62,8 @@ The prototype consists of three main sections:
 - Custom-designed PCB.
 - Capacitor for servo supply stabilization.
 - External 5V power supply connection.
+
+  
 
 ### Software System
 
