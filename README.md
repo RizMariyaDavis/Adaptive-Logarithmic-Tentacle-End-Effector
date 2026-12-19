@@ -1,32 +1,281 @@
-# Builder-in-Residence — Project Template
+# Adaptive End Effector – Logarithmic Robotic Tentacle
 
-Template repo for BIR projects. Click **Use this template** to start your own copy.
+**Hardware Hackathon 4.0 | Adaptive Robotic End-Effector Mechanisms for Industrial Automation**
 
-## What goes where
+\<p align="center">
+&#x20; \<em>A tendon-driven, servo-actuated robotic tentacle designed for adaptive object gripping.\</em>
+\</p>
 
-- `docs/` — project overview and weekly logs. This folder becomes your website.
-- `code/` — firmware, scripts, anything runnable.
-- `cad/` — 3D models and design files (STL, STEP, F3D, 3MF).
+---
 
-## Preview the docs locally
+## 1. Project Overview
 
-    pip install mkdocs-material
-    mkdocs serve
+Conventional robotic grippers are generally designed to handle objects of specific shapes and sizes. However, in industrial environments, objects can vary significantly in their geometry, dimensions, weight, and surface characteristics. This makes it difficult for a single conventional gripper to handle different objects efficiently.
 
-Open http://127.0.0.1:8000 and edit files under `docs/` — the preview reloads as you save.
+To explore an alternative approach, we developed an **Adaptive End Effector using a Logarithmic Robotic Tentacle**.
 
-## Publishing (GitHub Pages)
+Our project uses a flexible, segmented tentacle structure controlled by three independently operated servo motors. Each servo motor pulls an individual tendon through a pulley-based mechanism, allowing the tentacle to bend in different directions.
 
-Every push to `main` rebuilds and publishes the site automatically (see `.github/workflows/deploy.yml`).
+Instead of relying on rigid gripping jaws, the tentacle is designed to adapt its shape around objects, providing a more flexible approach to robotic grasping.
 
-First-time setup:
+The primary objective is to develop a mechanism capable of grasping, lifting, and releasing objects of different shapes and sizes.
 
-1. Push once and let the Action finish. It creates a `gh-pages` branch.
-2. Settings → Pages → Source: **Deploy from a branch** → `gh-pages` / `root`.
+## 2. Problem Statement
 
-Your site will be live at `https://<org-or-user>.github.io/<repo>/`.
+### Adaptive Robotic End-Effector Mechanisms for Industrial Automation
 
+Industrial robotic arms often require specialised end effectors for handling different materials, geometries, weights and surface characteristics. Conventional grippers designed for a single application limit the flexibility of robotic systems and increase the cost and downtime associated with changing production requirements.
 
-## Weekly logs
+Our project explores the development of an adaptive robotic end effector that can accommodate variations in object shape and size without extensive mechanical reconfiguration.
 
-Fill in `docs/week-01.md` through `docs/week-09.md` as you go. Keep them short: what you did, what's blocking you, what's next.
+## 3. Our Approach
+
+We chose a logarithmic tentacle-inspired design to explore a more flexible gripping mechanism.
+
+The system consists of a single segmented tentacle with three independently controlled tendons. Each tendon is connected to a servo motor through a pulley mechanism.
+
+The working concept is based on differential tendon movement:
+
+- Pulling one tendon creates bending towards its direction.
+- The other two tendons are allowed to loosen to accommodate the movement.
+- By independently controlling the three servo motors, different bending directions can be achieved.
+- Coordinated tendon movement allows the tentacle to adapt around an object.
+
+We selected fishing line as the tendon material to reduce friction and allow smoother movement through the tentacle.
+
+## 4. System Architecture
+
+The prototype consists of three main sections:
+
+### Mechanical System
+
+- 3D-printed logarithmic segmented tentacle.
+- Three tendon pathways.
+- 3D-printed pulley mechanism.
+- Servo motor mounting arrangement.
+- Laser-cut base for supporting the pulley system.
+
+### Electronic System
+
+- GLYPH 2040 RP2040 development board.
+- Three MG90S metal gear servo motors.
+- Custom-designed PCB.
+- Capacitor for servo supply stabilization.
+- External 5V power supply connection.
+
+### Software System
+
+- Firmware developed using FirmGen-CraftifAI
+- Independent servo motor control.
+- Tendon movement and bending control.
+
+## 5. Hardware Components – Bill of Materials
+
+| Component                           | Quantity | Cost |
+| ----------------------------------- | -------: | ---: |
+| MG90S Metal Gear Micro Servo Motor  |        3 | ₹897 |
+| GLYPH 2040 RP2040 Development Board |        1 | ₹599 |
+| 2×40 Male Pin Header                |        1 |  ₹44 |
+| 220 µF 50 V Capacitor               |        1 |  ₹29 |
+| Desoldering Wick                    |        2 | ₹198 |
+| 2-Pin Screw Terminal (5.01 mm)      |        1 |  ₹29 |
+| USB-A to USB-C Power-Only Cable     |        1 | ₹199 |
+
+**Total listed component cost: ₹1,995**
+
+### Additional Mechanical Materials
+
+- 3D-printing filament for the tentacle and pulley.
+- Fishing line for tendon actuation.
+- Flexible backbone material.
+- Laser-cut base material.
+
+## 6. PCB Design
+
+One of the important design decisions was to make our PCB expandable.
+
+Although our initial prototype uses only one tentacle, we designed the PCB to support up to three tentacles in the future.
+
+The PCB was designed around the GLYPH 2040 RP2040 development board and includes:
+
+| PCB Feature               | Provision                |
+| ------------------------- | ------------------------ |
+| Microcontroller footprint | GLYPH 2040 RP2040        |
+| Servo connections         | 9 (3 per tentacle)       |
+| Capacitor footprints      | 3                        |
+| External power input      | 5V, 2A connection points |
+
+For the initial implementation, we use only three servo connections and one capacitor to control a single tentacle.
+
+The PCB design was completed, Gerber files were generated, and the board was manufactured by Lions Circuit. The required components were subsequently soldered onto the PCB and the board was tested.
+
+**PCB Design Files:** [Add PCB project link here]
+
+**Gerber Files:** [Add Gerber folder link here]
+
+## 7. Mechanical Design and CAD
+
+The mechanical structure was designed using 3D modelling software.
+
+The major CAD components include:
+
+1. **Logarithmic Tentacle:** A segmented structure with gradually decreasing diameter towards the tip.
+2. **Pulley Mechanism:** Designed to convert servo rotation into tendon-pulling movement.
+3. **Servo Mounting:** Dedicated mounting positions for three MG90S servo motors.
+4. **Laser-Cut Base:** A supporting structure for mounting the pulley system.
+
+During the pulley design, we calculated the required tendon displacement and used an estimated travel of approximately 7 cm as a reference for determining the pulley dimensions.
+
+### CAD Files
+
+| Design           | File                   |
+| ---------------- | ---------------------- |
+| Tentacle model   | [View CAD files](cad/) |
+| Pulley mechanism | [View CAD files](cad/) |
+| Base design      | [View CAD files](cad/) |
+
+*STEP files are included in the CAD directory.*
+
+## 8. Firmware Development – FirmGen
+
+We used **FirmGen by CraftifAI**, an agentic AI firmware-generation tool from its Orbit embedded-engineering suite, to assist with firmware development.
+
+Initially, RP2040 was not available as a supported platform in FirmGen. With the help of the hackathon organizers, an RP2040 platform was made available, allowing us to continue the development process.
+
+We uploaded our hardware schematic and provided natural-language instructions describing the expected functionality.
+
+Through multiple iterations and doubt-solving sessions, we refined our requirements and generated the firmware for controlling the three servo motors.
+
+The generated firmware was used to control the tendon-pulling mechanism and produce the required tentacle bending movements.
+
+### Firmware Files
+
+- [Firmware source code](code/)
+- [FirmGen exported chat](code/FirmGen-Export/)
+- [FirmGen task list screenshots](docs/images/)
+
+## 9. How to Build the Project
+
+The following steps describe the overall prototype development process.
+
+**Step 1 – Fabricate the Mechanical Parts**
+
+3D-print the segmented tentacle and pulley mechanism using the provided CAD models.
+
+**Step 2 – Prepare the Base**
+
+Laser-cut the base according to the design files and prepare the mounting arrangement.
+
+**Step 3 – Assemble the Tentacle**
+
+Connect the tentacle segments using the selected flexible backbone material and route the three fishing-line tendons through their respective pathways.
+
+**Step 4 – Assemble the Pulley System**
+
+Mount the three MG90S servo motors in their designated positions and connect the tendons to the pulley mechanism.
+
+**Step 5 – Assemble the Electronics**
+
+Solder the required components onto the custom PCB and connect the GLYPH 2040 RP2040 development board.
+
+**Step 6 – Connect the Power Supply**
+
+Connect the external 5V supply to the designated PCB power input and establish the servo and controller connections according to the circuit schematic.
+
+**Step 7 – Upload the Firmware**
+
+Use the generated FirmGen firmware to program the RP2040 controller.
+
+**Step 8 – Test the Movement**
+
+Test the individual servo movements and observe how tendon pulling produces the required bending motion.
+
+## 10. Repository Structure
+
+```text
+Hardware_Hackathon4.0_AdaptiveLogarithmicTentacle/
+│
+├── cad/
+│   ├── Tentacle/
+│   ├── Pulley/
+│   └── Base/
+│
+├── code/
+│   ├── Firmware/
+│   └── FirmGen-Export/
+│
+├── docs/
+│   ├── Day-01.md
+│   ├── Day-02.md
+│   ├── Day-03.md
+│   ├── Day-04.md
+│   ├── PCB/
+│   └── images/
+│
+└── README.md
+```
+
+## 11. Four-Day Development Journey
+
+Our project evolved through four days of designing, experimenting and building.
+
+| Day   | Development                                                                                      |
+| ----- | ------------------------------------------------------------------------------------------------ |
+| Day 1 | Problem identification, concept development, reference research and component selection.         |
+| Day 2 | Tentacle CAD design, pulley calculations, PCB design and Gerber generation.                      |
+| Day 3 | FirmGen firmware development, laser-cut base design, tendon material selection and PCB assembly. |
+| Day 4 | Mechanical fabrication, final assembly and firmware integration.                                 |
+
+For a detailed account of our development process:
+
+- [Day 1 – Problem Identification](docs/Day-01.md)
+- [Day 2 – Mechanical and PCB Design](docs/Day-02.md)
+- [Day 3 – Firmware and PCB Assembly](docs/Day-03.md)
+- [Day 4 – Final Assembly](docs/Day-04.md)
+
+## 12. Project Gallery
+
+Photographs from our design, fabrication and assembly process.
+
+| Description             | Photograph                        |
+| ----------------------- | --------------------------------- |
+| Tentacle CAD design     | `docs/images/tentacle-design.jpg` |
+| Pulley mechanism        | `docs/images/pulley-design.jpg`   |
+| PCB design and assembly | `docs/images/pcb-assembly.jpg`    |
+| Final prototype         | `docs/images/final-prototype.jpg` |
+| Team photograph         | `docs/images/team.jpg`            |
+
+## 13. Project Demonstration
+
+A short demonstration of our robotic tentacle, showing its mechanical structure, servo actuation and bending mechanism.
+
+**Demo Video:** [Add YouTube video link here]
+
+## 14. Current Limitations and Future Improvements
+
+The current prototype represents our initial implementation of a tendon-driven adaptive robotic end effector.
+
+Some areas that can be improved in future versions include:
+
+- **Gripping Force Control:** Integrating force sensors to regulate gripping pressure.
+- **Object Detection:** Using cameras or sensors to identify object shapes and sizes.
+- **Grasp Verification:** Adding sensors to confirm successful object gripping and release.
+- **Multi-Tentacle Expansion:** Using the expandable PCB design to control up to three tentacles.
+- **Improved Motion Control:** Developing more precise tendon coordination and bending algorithms.
+- **Material Optimization:** Exploring improved flexible materials for better durability and reduced friction.
+
+## 15. Acknowledgements
+
+We would like to thank the Hardware Hackathon 4.0 organizers and mentors for providing us with the opportunity, resources and technical guidance to develop this project.
+
+We also acknowledge the support provided by the FirmGen team and CraftifAI during firmware development, particularly in enabling the RP2040 platform for our implementation.
+
+PCB fabrication was carried out with Lions Circuit.
+
+---
+
+**Project:** Adaptive End Effector – Logarithmic Robotic Tentacle
+
+**Hackathon:** Hardware Hackathon 4.0
+
+**Repository:** Hardware_Hackathon4.0_AdaptiveLogarithmicTentacle
