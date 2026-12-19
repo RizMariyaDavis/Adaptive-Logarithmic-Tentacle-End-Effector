@@ -89,9 +89,8 @@ The prototype consists of three main sections:
 - Firmware developed using FirmGen-CraftifAI
 - Independent servo motor control.
 - Tendon movement and bending control.
-  <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/aa4dc91c-2714-4284-9d84-0045b29b43f7" />
+<img width="1600" height="955" alt="image" src="https://github.com/user-attachments/assets/3a0a7a3d-b272-4210-b6bf-cb073570a683" />
 
-  <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/3ee30b22-ffb5-4f73-99bf-4208aa05e974" />
 
 
 ## 5. Hardware Components – Bill of Materials
@@ -184,6 +183,9 @@ We uploaded our hardware schematic and provided natural-language instructions de
 Through multiple iterations and doubt-solving sessions, we refined our requirements and generated the firmware for controlling the three servo motors.
 
 The generated firmware was used to control the tendon-pulling mechanism and produce the required tentacle bending movements.
+  <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/aa4dc91c-2714-4284-9d84-0045b29b43f7" />
+
+  <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/3ee30b22-ffb5-4f73-99bf-4208aa05e974" />
 
 ### Firmware Files
 
@@ -278,6 +280,8 @@ Our project evolved through four days of designing, experimenting and building.
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/1422bad7-a5c1-45a9-a656-398073570a27" />
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/c12b522a-5549-4af3-9dda-4cbd7703a950" />
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/a48eb5bb-17db-49ba-aa31-f7ec09d2cdee" />
+<img width="717" height="1600" alt="image" src="https://github.com/user-attachments/assets/64c53b82-68f0-404f-adaf-96b00309faf1" />
+
 
 
 
