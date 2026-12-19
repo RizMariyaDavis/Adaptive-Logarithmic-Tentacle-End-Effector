@@ -2,12 +2,6 @@
 
 **Hardware Hackathon 4.0 | Adaptive Robotic End-Effector Mechanisms for Industrial Automation**
 
-\<p align="center">
-&#x20; \<em>A tendon-driven, servo-actuated robotic tentacle designed for adaptive object gripping.\</em>
-\</p>
-
----
-
 ## 1. Project Overview
 
 Conventional robotic grippers are generally designed to handle objects of specific shapes and sizes. However, in industrial environments, objects can vary significantly in their geometry, dimensions, weight, and surface characteristics. This makes it difficult for a single conventional gripper to handle different objects efficiently.
