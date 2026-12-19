@@ -275,6 +275,11 @@ Our project evolved through four days of designing, experimenting and building.
 
 ## 12. Project Gallery
 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/1422bad7-a5c1-45a9-a656-398073570a27" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/c12b522a-5549-4af3-9dda-4cbd7703a950" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/a48eb5bb-17db-49ba-aa31-f7ec09d2cdee" />
+
+
 
 ## 13. Project Demonstration
 
