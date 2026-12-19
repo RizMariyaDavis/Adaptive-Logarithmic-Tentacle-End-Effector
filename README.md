@@ -280,7 +280,7 @@ Our project evolved through four days of designing, experimenting and building.
 
 A short demonstration of our robotic tentacle, showing its mechanical structure, servo actuation and bending mechanism.
 
-**Demo Video:** [Add YouTube video link here]
+**Demo Video:** https://youtube.com/shorts/aME6i-YcByg?si=jace-nBHKDRYCYLc
 
 ## 14. Current Limitations and Future Improvements
 
