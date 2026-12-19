@@ -51,8 +51,6 @@ The prototype consists of three main sections:
 - Servo motor mounting arrangement.
 - Laser-cut base for supporting the pulley system.
 
-  <img width="1600" height="955" alt="image" src="https://github.com/user-attachments/assets/6a9729bb-a460-40d0-8827-e90700e4a6cd" />
-  <img width="1600" height="955" alt="image" src="https://github.com/user-attachments/assets/4eaacb4c-052f-478c-88b7-ee15240a8cd3" />
   <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/08e64d7c-6369-40f9-a817-144e01be185c" />
   <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/a31fe4ee-3458-4d2f-bccd-73afbc324839" />
 
