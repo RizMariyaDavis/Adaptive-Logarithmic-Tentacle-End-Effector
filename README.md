@@ -1,5 +1,5 @@
 # Adaptive End Effector – Logarithmic Robotic Tentacle
-_silicore.kicad_pro.lck
+
 **Hardware Hackathon 4.0 | Adaptive Robotic End-Effector Mechanisms for Industrial Automation**
 
 ## 1. Project Overview
@@ -124,9 +124,9 @@ For the initial implementation, we use only three servo connections and one capa
 
 The PCB design was completed, Gerber files were generated, and the board was manufactured by Lions Circuit. The required components were subsequently soldered onto the PCB and the board was tested.
 
-**PCB Design Files:** [Add PCB project link here]
-
-**Gerber Files:** [Add Gerber folder link here]
+- [PCB Layout (.KiCad PCB)](pcb/silicore.kicad_pcb)
+- [PCB Gerber File (.ZIP)](pcb/pcb_design.zip)
+- [PCB Folder](pcb/)
 
 <img width="1067" height="567" alt="Screenshot 2026-12-19 114440" src="https://github.com/user-attachments/assets/bf4129ce-ea4c-4ac0-b3ea-3fde44ce9998" />
 <img width="463" height="582" alt="Screenshot 2026-12-19 115530" src="https://github.com/user-attachments/assets/b31a5c2d-756e-4f21-bd54-49cc90ef2ed9" />
@@ -150,16 +150,14 @@ During the pulley design, we calculated the required tendon displacement and use
 
 
 ### CAD Files
-Complete CAD Assembly (.STEP)
 
-Laser-Cut Design (.DXF)
-
-Pulley System (.STL)
-
-Servo Holder (.STL)
-
-Soft Tentacle (.STL)
-*STEP files are included in the CAD directory.*
+- [Complete CAD Assembly (.STEP)](cad/cad_complete.step.step)
+- [Laser-Cut Design (.DXF)](cad/laser_cut.dxf)
+- [Pulley System (.STL)](cad/pulley_system.stl)
+- [Servo Holder (.STL)](cad/servo_holder.stl)
+- [Soft Tentacle (.STL)](cad/soft_tentacle.stl)
+- [CAD Folder](cad/)
+- [CAD README](cad/README.md)
 
 ## 8. Firmware Development – FirmGen
 
@@ -251,18 +249,14 @@ Our project evolved through four days of designing, experimenting and building.
 | Day 3 | FirmGen firmware development, laser-cut base design, tendon material selection and PCB assembly. |
 | Day 4 | Mechanical fabrication, final assembly and firmware integration.                                 |
 
+- [Day 1 – Problem Selection and Initial Concept](docs/Day-01.md)
+- [Day 2 – Mechanical Design and PCB Development](docs/Day-02.md)
+- [Day 3 – Firmware Development and PCB Testing](docs/Day-03.md)
+- [Day 4 – Assembly and Integration](docs/Day-04.md)
+
 
 ## 12. Project Gallery
 
-Photographs from our design, fabrication and assembly process.
-
-| Description             | Photograph                        |
-| ----------------------- | --------------------------------- |
-| Tentacle CAD design     | `docs/images/tentacle-design.jpg` |
-| Pulley mechanism        | `docs/images/pulley-design.jpg`   |
-| PCB design and assembly | `docs/images/pcb-assembly.jpg`    |
-| Final prototype         | `docs/images/final-prototype.jpg` |
-| Team photograph         | `docs/images/team.jpg`            |
 
 ## 13. Project Demonstration
 
