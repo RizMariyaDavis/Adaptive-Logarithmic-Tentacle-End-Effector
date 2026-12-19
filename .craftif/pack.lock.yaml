@@ -1,0 +1,5 @@
+# Which pack drives this project. Written by Firmgen; edit only to switch packs.
+pack: com.raspberrypi.pico-sdk
+version: 0.4.0
+board: glyph-2040
+example: hello_world/usb
