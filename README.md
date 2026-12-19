@@ -231,7 +231,7 @@ Test the individual servo movements and observe how tendon pulling produces the 
 
 ## 10. Repository Structure
 
-```text
+
 Hardware_Hackathon4.0_Adaptive-Logarithmic-Tentacle-End-Effector/
 │
 ├── cad/
